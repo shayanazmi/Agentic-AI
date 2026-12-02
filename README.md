@@ -20,7 +20,7 @@ The motivation behind this repository is to **experiment, build, and learn** by 
 | Lab | Topic & Project | Key Concepts | Notebook | Docs |
 | :--- | :--- | :--- | :--- | :--- |
 | **Lab 01** | **Persona-Based Conversational AI** — *Allama Muhammad Iqbal* | System prompt design, 7 prompting techniques, V1 → V2 evaluation, anti-hallucination constraints, multilingual lock | [`iqbal_persona_assistant.ipynb`](./lab-01-persona-based-conv-ai/iqbal_persona_assistant.ipynb) | [README](./lab-01-persona-based-conv-ai/README.md) |
-| **Lab 02** | **OpenAI Chat Completions & Conversation State** | Single-turn & multi-turn memory, `messages` history, structured exception handling (`AuthenticationError`, `RateLimitError`, `APIError`) | [`openai_chat_completions.ipynb`](./lab-02-openai-chat-completions/openai_chat_completions.ipynb) | [README](./lab-02-openai-chat-completions/README.md) |
+| **Lab 02** | **OpenAI-Format Chat Completions (NVIDIA NIM)** | Single-turn & multi-turn memory, `messages` history, streaming reasoning tokens, structured exception handling | [`openai_chat_completions.ipynb`](./lab-02-openai-chat-completions/openai_chat_completions.ipynb) | [README](./lab-02-openai-chat-completions/README.md) |
 
 ---
 
@@ -64,6 +64,5 @@ All labs share a single `.env` file at the repository root:
    cp .env.example .env
    ```
    Add your keys to `.env`:
-   - `NVIDIA_API_KEY` — used in Lab 01 (NVIDIA NIM)
-   - `OPENAI_API_KEY` — used in Lab 02 (or use Google Colab Secrets)
+   - `NVIDIA_API_KEY` — used in Lab 01 & Lab 02 via NVIDIA NIM (or use Google Colab Secrets)
 3. **Run any lab:** Open the desired `.ipynb` file and run cells top-to-bottom. Each notebook automatically locates the root `.env`.
