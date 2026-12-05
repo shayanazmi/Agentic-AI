@@ -22,6 +22,7 @@ The motivation behind this repository is to **experiment, build, and learn** by 
 | **Lab 01** | **Persona-Based Conversational AI** — *Allama Muhammad Iqbal* | System prompt design, 7 prompting techniques, V1 → V2 evaluation, anti-hallucination constraints, multilingual lock | [`iqbal_persona_assistant.ipynb`](./lab-01-persona-based-conv-ai/iqbal_persona_assistant.ipynb) | [README](./lab-01-persona-based-conv-ai/README.md) |
 | **Lab 02** | **OpenAI-Format Chat Completions (NVIDIA NIM)** | Single-turn & multi-turn memory, `messages` history, streaming reasoning tokens, structured exception handling | [`openai_chat_completions.ipynb`](./lab-02-openai-chat-completions/openai_chat_completions.ipynb) | [README](./lab-02-openai-chat-completions/README.md) |
 | **Lab 03** | **FastAPI Service with Custom Actions & OpenAPI** — *Discount Bleed Profit Auditor* | FastAPI, Uvicorn, Pandas preprocessing & imputation, Pydantic validation, custom POST actions, OpenAPI & Swagger UI | [`main.py`](./Lab03-FastAPI-DataScience/main.py) | [README](./Lab03-FastAPI-DataScience/README.md) |
+| **Lab 04** | **Semantic Kernel Service Wrapper & Function Chains** — *Retail Discount Bleed Pipeline* | Microsoft Semantic Kernel (`@kernel_function`), sequential function chaining, JSON envelopes, NVIDIA NIM + fallback, `pytest` | [`main.py`](./Lab04-SemanticKernel-FunctionChains/main.py) | [README](./Lab04-SemanticKernel-FunctionChains/README.md) |
 | **LCA 02** | **LCA Activity 2** — *Built on Lab 01 Agent* | Applied persona-based agent activity extending Lab 01 | [`lca_activity_2_shayanazmi (1).ipynb`](./lca_activity_2_shayanazmi%20(1).ipynb) | — |
 
 ---
@@ -57,6 +58,17 @@ Agentic-AI/
 │   ├── requirements.txt
 │   ├── data/
 │   └── screenshots/
+├── Lab04-SemanticKernel-FunctionChains/   # Lab 04: Semantic Kernel Function Chains
+│   ├── README.md
+│   ├── reflection.md
+│   ├── main.py
+│   ├── service_wrapper.py
+│   ├── requirements.txt
+│   ├── plugins/
+│   ├── data/
+│   ├── outputs/
+│   ├── screenshots/
+│   └── tests/
 └── lca_activity_2_shayanazmi (1).ipynb    # LCA Activity 2 (using Lab 01 agent)
 ```
 

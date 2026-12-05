@@ -1,0 +1,87 @@
+{
+  "status": "ok",
+  "stage": "generate_report",
+  "run_name": "sample_regional",
+  "narrative_source": "nvidia_nim",
+  "executive_narrative": [
+    "9 of 17 orders lost money, producing -$575 profit on $5,750 sales with a 32.65% average discount.",
+    "Machines, Tables, and Binders drove $620, $230, and $210 in profit loss respectively, with average discounts of 75%, 38%, and 70%.",
+    "Capping discounts at 15% would affect 9 orders, skip 1 full-discount order, and recover $1,601.16 in profit, shifting net result from -$575 to +$1,026.16."
+  ],
+  "source_file": "sample_regional_sales.csv",
+  "cleaning_report": {
+    "raw_rows": 18,
+    "dropped_rows": 1,
+    "imputed_values": 2,
+    "clean_rows": 17
+  },
+  "filter_summary": {
+    "region": "All",
+    "category": "All",
+    "matched_rows": 17
+  },
+  "kpis": {
+    "total_orders": 17,
+    "total_sales": 5750.0,
+    "total_profit": -575.0,
+    "avg_discount_pct": 32.65
+  },
+  "category_breakdown": {
+    "Furniture": {
+      "orders": 6,
+      "sales": 2345.0,
+      "profit": -257.0
+    },
+    "Office Supplies": {
+      "orders": 6,
+      "sales": 555.0,
+      "profit": -123.0
+    },
+    "Technology": {
+      "orders": 5,
+      "sales": 2850.0,
+      "profit": -195.0
+    }
+  },
+  "discount_bleed": {
+    "min_discount_pct": 20.0,
+    "loss_making_orders": 9,
+    "total_profit_lost": -1135.0,
+    "worst_subcategories": [
+      {
+        "Sub-Category": "Machines",
+        "loss_orders": 2,
+        "total_sales": 900.0,
+        "total_profit_lost": -620.0,
+        "avg_discount": 0.75
+      },
+      {
+        "Sub-Category": "Tables",
+        "loss_orders": 2,
+        "total_sales": 1120.0,
+        "total_profit_lost": -230.0,
+        "avg_discount": 0.38
+      },
+      {
+        "Sub-Category": "Binders",
+        "loss_orders": 3,
+        "total_sales": 215.0,
+        "total_profit_lost": -210.0,
+        "avg_discount": 0.7
+      }
+    ]
+  },
+  "cap_simulation": {
+    "max_discount_cap_pct": 15.0,
+    "orders_affected": 9,
+    "skipped_full_discount_orders": 1,
+    "current_profit": -575.0,
+    "projected_profit": 1026.16,
+    "profit_recovered": 1601.16
+  },
+  "saved_files": {
+    "markdown_report": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/sample_regional_report.md",
+    "json_summary": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/sample_regional_summary.json"
+  },
+  "report_markdown": "# Sales & Discount Bleed Executive Report (`sample_regional`)\n\n- **Source Dataset:** `sample_regional_sales.csv`\n- **Scope:** Region = `All` | Category = `All`\n- **Data Cleaning:** 18 raw -> 17 clean rows (dropped 1, imputed 2)\n\n## Overall KPIs\n- **Total Orders:** 17\n- **Total Sales:** $5,750.00\n- **Total Profit:** $-575.00\n- **Average Discount:** 32.65%\n\n## Category Breakdown\n| Category | Orders | Sales | Profit |\n| :--- | ---: | ---: | ---: |\n| Furniture | 6 | $2,345.00 | $-257.00 |\n| Office Supplies | 6 | $555.00 | $-123.00 |\n| Technology | 5 | $2,850.00 | $-195.00 |\n\n## Discount Bleed (>= 20.0% Discount & Negative Profit)\n- **Loss-Making Orders:** 9\n- **Total Profit Lost:** $-1,135.00\n\n| Sub-Category | Loss Orders | Sales | Profit Lost | Avg Discount |\n| :--- | ---: | ---: | ---: | ---: |\n| Machines | 2 | $900.00 | $-620.00 | 75.0% |\n| Tables | 2 | $1,120.00 | $-230.00 | 38.0% |\n| Binders | 3 | $215.00 | $-210.00 | 70.0% |\n\n## Discount Cap Simulation (Max 15.0%)\n- **Orders Affected:** 9 (skipped 1 at 100% discount)\n- **Current Profit:** $-575.00\n- **Projected Profit:** $1,026.16\n- **Estimated Profit Recovered:** +$1,601.16\n\n## Executive Recommendations (`nvidia_nim`)\n- 9 of 17 orders lost money, producing -$575 profit on $5,750 sales with a 32.65% average discount.\n- Machines, Tables, and Binders drove $620, $230, and $210 in profit loss respectively, with average discounts of 75%, 38%, and 70%.\n- Capping discounts at 15% would affect 9 orders, skip 1 full-discount order, and recover $1,601.16 in profit, shifting net result from -$575 to +$1,026.16.\n"
+}

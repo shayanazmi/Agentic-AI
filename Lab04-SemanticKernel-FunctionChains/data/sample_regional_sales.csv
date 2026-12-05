@@ -1,0 +1,19 @@
+Order ID,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit,Postal Code
+REG-1001, East ,Furniture,Tables,500.00,2,0.40,-120.00,10001
+REG-1002,West,Office Supplies,Binders,120.00,4,0.70,-95.00,90001
+REG-1003,West,Technology,Phones,800.00,2,0.10,160.00,
+REG-1004,East,Office Supplies,Paper,60.00,3,0.00,25.00,10002
+REG-1005,South,Furniture,Chairs,450.00,3,0.30,-45.00,30301
+REG-1006,Central,Technology,Machines,900.00,1,0.50,-220.00,60601
+REG-1007,West,Furniture,Bookcases,300.00,2,0.25,-30.00,90002
+REG-1008,East,Technology,Accessories,150.00,5,0.00,55.00,10003
+REG-1009,South,Office Supplies,Binders,40.00,2,0.80,-65.00,
+REG-1010,Central,Furniture,Tables,620.00,2,0.35,-110.00,60602
+REG-1011,West,Office Supplies,Storage,210.00,3,0.10,42.00,90003
+REG-1012,East,Furniture,Chairs,380.00,2,0.20,18.00,10004
+REG-1013,North-Bad,,,,bad_num,,
+REG-1014,South,Technology,Phones,1000.00,2,0.15,210.00,30302
+REG-1015,Central,Office Supplies,Binders,55.00,3,0.60,-50.00,60603
+REG-1016,West,Technology,Machines,0.00,1,1.00,-400.00,90004
+REG-1017,East,Furniture,Furnishings,95.00,3,0.00,30.00,10005
+REG-1018,South,Office Supplies,Art,70.00,2,0.10,20.00,30303

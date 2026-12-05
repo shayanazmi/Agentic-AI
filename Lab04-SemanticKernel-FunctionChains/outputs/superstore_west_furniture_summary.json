@@ -1,0 +1,77 @@
+{
+  "status": "ok",
+  "stage": "generate_report",
+  "run_name": "superstore_west_furniture",
+  "narrative_source": "deterministic_fallback",
+  "executive_narrative": [
+    "Audit flagged 138 loss-making orders at >= 20.0% discount, costing $12,329.23 in profit.",
+    "Primary margin leak comes from 'Tables' ($-5,956.67 net loss across discounted orders).",
+    "Capping discounts at 15.0% across 361 orders projects +$19,005.23 in recovered profit."
+  ],
+  "source_file": "superstore.csv",
+  "cleaning_report": {
+    "raw_rows": 10800,
+    "dropped_rows": 806,
+    "imputed_values": 11,
+    "clean_rows": 9994
+  },
+  "filter_summary": {
+    "region": "West",
+    "category": "Furniture",
+    "matched_rows": 707
+  },
+  "kpis": {
+    "total_orders": 707,
+    "total_sales": 252612.74,
+    "total_profit": 11504.95,
+    "avg_discount_pct": 13.14
+  },
+  "category_breakdown": {
+    "Furniture": {
+      "orders": 707,
+      "sales": 252612.74,
+      "profit": 11504.95
+    }
+  },
+  "discount_bleed": {
+    "min_discount_pct": 20.0,
+    "loss_making_orders": 138,
+    "total_profit_lost": -12329.23,
+    "worst_subcategories": [
+      {
+        "Sub-Category": "Tables",
+        "loss_orders": 49,
+        "total_sales": 23883.84,
+        "total_profit_lost": -5956.67,
+        "avg_discount": 0.31
+      },
+      {
+        "Sub-Category": "Bookcases",
+        "loss_orders": 15,
+        "total_sales": 2459.38,
+        "total_profit_lost": -3894.94,
+        "avg_discount": 0.7
+      },
+      {
+        "Sub-Category": "Chairs",
+        "loss_orders": 67,
+        "total_sales": 21361.21,
+        "total_profit_lost": -2390.38,
+        "avg_discount": 0.2
+      }
+    ]
+  },
+  "cap_simulation": {
+    "max_discount_cap_pct": 15.0,
+    "orders_affected": 361,
+    "skipped_full_discount_orders": 0,
+    "current_profit": 11504.95,
+    "projected_profit": 30510.18,
+    "profit_recovered": 19005.23
+  },
+  "saved_files": {
+    "markdown_report": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/superstore_west_furniture_report.md",
+    "json_summary": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/superstore_west_furniture_summary.json"
+  },
+  "report_markdown": "# Sales & Discount Bleed Executive Report (`superstore_west_furniture`)\n\n- **Source Dataset:** `superstore.csv`\n- **Scope:** Region = `West` | Category = `Furniture`\n- **Data Cleaning:** 10800 raw -> 9994 clean rows (dropped 806, imputed 11)\n\n## Overall KPIs\n- **Total Orders:** 707\n- **Total Sales:** $252,612.74\n- **Total Profit:** $11,504.95\n- **Average Discount:** 13.14%\n\n## Category Breakdown\n| Category | Orders | Sales | Profit |\n| :--- | ---: | ---: | ---: |\n| Furniture | 707 | $252,612.74 | $11,504.95 |\n\n## Discount Bleed (>= 20.0% Discount & Negative Profit)\n- **Loss-Making Orders:** 138\n- **Total Profit Lost:** $-12,329.23\n\n| Sub-Category | Loss Orders | Sales | Profit Lost | Avg Discount |\n| :--- | ---: | ---: | ---: | ---: |\n| Tables | 49 | $23,883.84 | $-5,956.67 | 31.0% |\n| Bookcases | 15 | $2,459.38 | $-3,894.94 | 70.0% |\n| Chairs | 67 | $21,361.21 | $-2,390.38 | 20.0% |\n\n## Discount Cap Simulation (Max 15.0%)\n- **Orders Affected:** 361 (skipped 0 at 100% discount)\n- **Current Profit:** $11,504.95\n- **Projected Profit:** $30,510.18\n- **Estimated Profit Recovered:** +$19,005.23\n\n## Executive Recommendations (`deterministic_fallback`)\n- Audit flagged 138 loss-making orders at >= 20.0% discount, costing $12,329.23 in profit.\n- Primary margin leak comes from 'Tables' ($-5,956.67 net loss across discounted orders).\n- Capping discounts at 15.0% across 361 orders projects +$19,005.23 in recovered profit.\n"
+}

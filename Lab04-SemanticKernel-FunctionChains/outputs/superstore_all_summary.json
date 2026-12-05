@@ -1,0 +1,101 @@
+{
+  "status": "ok",
+  "stage": "generate_report",
+  "run_name": "superstore_all",
+  "narrative_source": "nvidia_nim",
+  "executive_narrative": [
+    "1,850 loss-making orders with discounts \u226520% lost $155,773.31 in profit, primarily from Binders (613 orders, -$38,510.50), Tables (-$32,412.15), and Machines (-$30,118.67).",
+    "Capping discounts at 15% for 5,050 orders is projected to recover $303,350.71 in profit, lifting total profit from $286,397.02 to $589,747.74.",
+    "Immediately enforce the 15% discount cap, prioritize subcategory monitoring for Binders and Tables, and redirect recovered margin toward strategic pricing or cost controls."
+  ],
+  "source_file": "superstore.csv",
+  "cleaning_report": {
+    "raw_rows": 10800,
+    "dropped_rows": 806,
+    "imputed_values": 11,
+    "clean_rows": 9994
+  },
+  "filter_summary": {
+    "region": "All",
+    "category": "All",
+    "matched_rows": 9994
+  },
+  "kpis": {
+    "total_orders": 9994,
+    "total_sales": 2297200.86,
+    "total_profit": 286397.02,
+    "avg_discount_pct": 15.62
+  },
+  "category_breakdown": {
+    "Furniture": {
+      "orders": 2121,
+      "sales": 741999.8,
+      "profit": 18451.27
+    },
+    "Office Supplies": {
+      "orders": 6026,
+      "sales": 719047.03,
+      "profit": 122490.8
+    },
+    "Technology": {
+      "orders": 1847,
+      "sales": 836154.03,
+      "profit": 145454.95
+    }
+  },
+  "discount_bleed": {
+    "min_discount_pct": 20.0,
+    "loss_making_orders": 1850,
+    "total_profit_lost": -155773.31,
+    "worst_subcategories": [
+      {
+        "Sub-Category": "Binders",
+        "loss_orders": 613,
+        "total_sales": 36140.61,
+        "total_profit_lost": -38510.5,
+        "avg_discount": 0.74
+      },
+      {
+        "Sub-Category": "Tables",
+        "loss_orders": 203,
+        "total_sales": 104978.55,
+        "total_profit_lost": -32412.15,
+        "avg_discount": 0.37
+      },
+      {
+        "Sub-Category": "Machines",
+        "loss_orders": 44,
+        "total_sales": 72456.25,
+        "total_profit_lost": -30118.67,
+        "avg_discount": 0.58
+      },
+      {
+        "Sub-Category": "Bookcases",
+        "loss_orders": 92,
+        "total_sales": 42191.59,
+        "total_profit_lost": -11823.5,
+        "avg_discount": 0.39
+      },
+      {
+        "Sub-Category": "Chairs",
+        "loss_orders": 231,
+        "total_sales": 90482.11,
+        "total_profit_lost": -9851.57,
+        "avg_discount": 0.26
+      }
+    ]
+  },
+  "cap_simulation": {
+    "max_discount_cap_pct": 15.0,
+    "orders_affected": 5050,
+    "skipped_full_discount_orders": 0,
+    "current_profit": 286397.02,
+    "projected_profit": 589747.74,
+    "profit_recovered": 303350.71
+  },
+  "saved_files": {
+    "markdown_report": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/superstore_all_report.md",
+    "json_summary": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/superstore_all_summary.json"
+  },
+  "report_markdown": "# Sales & Discount Bleed Executive Report (`superstore_all`)\n\n- **Source Dataset:** `superstore.csv`\n- **Scope:** Region = `All` | Category = `All`\n- **Data Cleaning:** 10800 raw -> 9994 clean rows (dropped 806, imputed 11)\n\n## Overall KPIs\n- **Total Orders:** 9,994\n- **Total Sales:** $2,297,200.86\n- **Total Profit:** $286,397.02\n- **Average Discount:** 15.62%\n\n## Category Breakdown\n| Category | Orders | Sales | Profit |\n| :--- | ---: | ---: | ---: |\n| Furniture | 2,121 | $741,999.80 | $18,451.27 |\n| Office Supplies | 6,026 | $719,047.03 | $122,490.80 |\n| Technology | 1,847 | $836,154.03 | $145,454.95 |\n\n## Discount Bleed (>= 20.0% Discount & Negative Profit)\n- **Loss-Making Orders:** 1,850\n- **Total Profit Lost:** $-155,773.31\n\n| Sub-Category | Loss Orders | Sales | Profit Lost | Avg Discount |\n| :--- | ---: | ---: | ---: | ---: |\n| Binders | 613 | $36,140.61 | $-38,510.50 | 74.0% |\n| Tables | 203 | $104,978.55 | $-32,412.15 | 37.0% |\n| Machines | 44 | $72,456.25 | $-30,118.67 | 58.0% |\n| Bookcases | 92 | $42,191.59 | $-11,823.50 | 39.0% |\n| Chairs | 231 | $90,482.11 | $-9,851.57 | 26.0% |\n\n## Discount Cap Simulation (Max 15.0%)\n- **Orders Affected:** 5,050 (skipped 0 at 100% discount)\n- **Current Profit:** $286,397.02\n- **Projected Profit:** $589,747.74\n- **Estimated Profit Recovered:** +$303,350.71\n\n## Executive Recommendations (`nvidia_nim`)\n- 1,850 loss-making orders with discounts \u226520% lost $155,773.31 in profit, primarily from Binders (613 orders, -$38,510.50), Tables (-$32,412.15), and Machines (-$30,118.67).\n- Capping discounts at 15% for 5,050 orders is projected to recover $303,350.71 in profit, lifting total profit from $286,397.02 to $589,747.74.\n- Immediately enforce the 15% discount cap, prioritize subcategory monitoring for Binders and Tables, and redirect recovered margin toward strategic pricing or cost controls.\n"
+}

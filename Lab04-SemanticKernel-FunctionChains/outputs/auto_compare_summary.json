@@ -1,0 +1,87 @@
+{
+  "status": "ok",
+  "stage": "generate_report",
+  "run_name": "auto_compare",
+  "narrative_source": "deterministic_fallback",
+  "executive_narrative": [
+    "Audit flagged 3 loss-making orders at >= 20.0% discount, costing $525.00 in profit.",
+    "Primary margin leak comes from 'Machines' ($-400.00 net loss across discounted orders).",
+    "Capping discounts at 15.0% across 2 orders projects +$260.00 in recovered profit."
+  ],
+  "source_file": "sample_regional_sales.csv",
+  "cleaning_report": {
+    "raw_rows": 18,
+    "dropped_rows": 1,
+    "imputed_values": 2,
+    "clean_rows": 17
+  },
+  "filter_summary": {
+    "region": "West",
+    "category": "All",
+    "matched_rows": 5
+  },
+  "kpis": {
+    "total_orders": 5,
+    "total_sales": 1430.0,
+    "total_profit": -323.0,
+    "avg_discount_pct": 43.0
+  },
+  "category_breakdown": {
+    "Furniture": {
+      "orders": 1,
+      "sales": 300.0,
+      "profit": -30.0
+    },
+    "Office Supplies": {
+      "orders": 2,
+      "sales": 330.0,
+      "profit": -53.0
+    },
+    "Technology": {
+      "orders": 2,
+      "sales": 800.0,
+      "profit": -240.0
+    }
+  },
+  "discount_bleed": {
+    "min_discount_pct": 20.0,
+    "loss_making_orders": 3,
+    "total_profit_lost": -525.0,
+    "worst_subcategories": [
+      {
+        "Sub-Category": "Machines",
+        "loss_orders": 1,
+        "total_sales": 0.0,
+        "total_profit_lost": -400.0,
+        "avg_discount": 1.0
+      },
+      {
+        "Sub-Category": "Binders",
+        "loss_orders": 1,
+        "total_sales": 120.0,
+        "total_profit_lost": -95.0,
+        "avg_discount": 0.7
+      },
+      {
+        "Sub-Category": "Bookcases",
+        "loss_orders": 1,
+        "total_sales": 300.0,
+        "total_profit_lost": -30.0,
+        "avg_discount": 0.25
+      }
+    ]
+  },
+  "cap_simulation": {
+    "max_discount_cap_pct": 15.0,
+    "orders_affected": 2,
+    "skipped_full_discount_orders": 1,
+    "current_profit": -323.0,
+    "projected_profit": -63.0,
+    "profit_recovered": 260.0
+  },
+  "saved_files": {
+    "markdown_report": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/auto_compare_report.md",
+    "json_summary": "/Users/shayanazmi/college/college/sem6/agentic ai/lab/Lab04-SemanticKernel-FunctionChains/outputs/auto_compare_summary.json"
+  },
+  "report_markdown": "# Sales & Discount Bleed Executive Report (`auto_compare`)\n\n- **Source Dataset:** `sample_regional_sales.csv`\n- **Scope:** Region = `West` | Category = `All`\n- **Data Cleaning:** 18 raw -> 17 clean rows (dropped 1, imputed 2)\n\n## Overall KPIs\n- **Total Orders:** 5\n- **Total Sales:** $1,430.00\n- **Total Profit:** $-323.00\n- **Average Discount:** 43.0%\n\n## Category Breakdown\n| Category | Orders | Sales | Profit |\n| :--- | ---: | ---: | ---: |\n| Furniture | 1 | $300.00 | $-30.00 |\n| Office Supplies | 2 | $330.00 | $-53.00 |\n| Technology | 2 | $800.00 | $-240.00 |\n\n## Discount Bleed (>= 20.0% Discount & Negative Profit)\n- **Loss-Making Orders:** 3\n- **Total Profit Lost:** $-525.00\n\n| Sub-Category | Loss Orders | Sales | Profit Lost | Avg Discount |\n| :--- | ---: | ---: | ---: | ---: |\n| Machines | 1 | $0.00 | $-400.00 | 100.0% |\n| Binders | 1 | $120.00 | $-95.00 | 70.0% |\n| Bookcases | 1 | $300.00 | $-30.00 | 25.0% |\n\n## Discount Cap Simulation (Max 15.0%)\n- **Orders Affected:** 2 (skipped 1 at 100% discount)\n- **Current Profit:** $-323.00\n- **Projected Profit:** $-63.00\n- **Estimated Profit Recovered:** +$260.00\n\n## Executive Recommendations (`deterministic_fallback`)\n- Audit flagged 3 loss-making orders at >= 20.0% discount, costing $525.00 in profit.\n- Primary margin leak comes from 'Machines' ($-400.00 net loss across discounted orders).\n- Capping discounts at 15.0% across 2 orders projects +$260.00 in recovered profit.\n"
+}
