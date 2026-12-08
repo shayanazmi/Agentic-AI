@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "session_id": "sess-b92b0d0f",
+  "scenario_name": "test_4c_incomplete",
+  "feedback": {
+    "feedback_id": "test_4c_incomplete",
+    "raw_text": "broken?",
+    "clean_text": "broken?",
+    "char_count": 7,
+    "ascii_ratio": 1.0,
+    "validation_status": "INCOMPLETE_OR_NON_ENGLISH",
+    "error_code": "WARN_INCOMPLETE_OR_NON_ENGLISH",
+    "warning": "Input is too short (< 10 chars) or non-English (< 50% ASCII)."
+  },
+  "status": "COMPLETED",
+  "execution_mode": "nim_round_robin",
+  "termination_reason": "Text 'FINAL_SYNTHESIS_COMPLETE' mentioned in TextMessage by Recommendation_Agent",
+  "sentiment": {
+    "polarity": "negative",
+    "emotion": "anger",
+    "confidence": 0.9,
+    "evidence_quote": "broken?"
+  },
+  "complaints": [
+    {
+      "complaint_id": "C1",
+      "category": "Product Quality",
+      "root_cause": "Product arrived damaged or defective",
+      "severity": 4,
+      "evidence_quote": "broken?"
+    }
+  ],
+  "recommendations": {
+    "actions": [
+      {
+        "action_id": "A1",
+        "linked_complaint_id": "C1",
+        "priority": "P1",
+        "owner_team": "Logistics/QA",
+        "action_text": "Initiate immediate replacement shipment for the damaged product and provide a prepaid return label.",
+        "rationale": "Severity 4 requires P1/P2 action; the customer reported a broken item, necessitating immediate resolution."
+      }
+    ],
+    "summary": "The customer reported a broken product, which requires immediate replacement and return instructions to resolve the high-severity quality issue."
+  },
+  "refinement_notes": [
+    "Input is too short (< 10 chars) or non-English (< 50% ASCII)."
+  ],
+  "saved_files": {
+    "report_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_4c_incomplete_report.json",
+    "report_md": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_4c_incomplete_report.md",
+    "log_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_4c_incomplete_chat_log.json",
+    "log_txt": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_4c_incomplete_chat_log.txt"
+  }
+}

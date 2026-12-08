@@ -1,0 +1,59 @@
+{
+  "session_id": "sess-b37c522e",
+  "scenario_name": "comparison_selector_test_1",
+  "execution_mode": "nim_selector",
+  "round_count": 4,
+  "refinement_count": 0,
+  "total_prompt_tokens": 858,
+  "total_completion_tokens": 223,
+  "total_tokens": 1081,
+  "total_latency_ms": 4040.5,
+  "termination_reason": "Text 'FINAL_SYNTHESIS_COMPLETE' mentioned in TextMessage by Recommendation_Agent",
+  "errors": [],
+  "turns": [
+    {
+      "turn_index": 1,
+      "agent_name": "user",
+      "message_type": "TextMessage",
+      "content": "Analyze customer feedback ID=cmp-sel-1 (validation_status=VALID).\nCustomer Feedback:\n\"\"\"The mobile app crashed twice during checkout and failed to complete my order.\"\"\"\n\nCollaborate in sequence: Sentiment_Analyst -> Complaint_Analyst -> Recommendation_Agent.",
+      "duration_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 2,
+      "agent_name": "Sentiment_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"polarity\": \"negative\", \"emotion\": \"frustration\", \"confidence\": 0.95, \"evidence_quote\": \"The mobile app crashed twice during checkout\"}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 191,
+      "completion_tokens": 37,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 3,
+      "agent_name": "Complaint_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"complaints\": [{\"complaint_id\": \"C1\", \"category\": \"App Functionality\", \"root_cause\": \"Mobile app instability during checkout process\", \"severity\": 4, \"evidence_quote\": \"The mobile app crashed twice during checkout\"}]}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 304,
+      "completion_tokens": 57,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 4,
+      "agent_name": "Recommendation_Agent",
+      "message_type": "TextMessage",
+      "content": "{\"actions\": [{\"action_id\": \"A1\", \"linked_complaint_id\": \"C1\", \"priority\": \"P1\", \"owner_team\": \"Mobile Development\", \"action_text\": \"Investigate and patch the mobile app stability issues specifically during the checkout flow to prevent crashes.\", \"rationale\": \"Severity 4 requires immediate P1/P2 action to resolve critical checkout failure impacting order completion.\"}], \"summary\": \"The customer experienced critical app crashes during checkout, preventing order completion. Immediate development action is required to stabilize the mobile checkout process.\"}\nFINAL_SYNTHESIS_COMPLETE",
+      "duration_ms": 0.0,
+      "prompt_tokens": 363,
+      "completion_tokens": 129,
+      "schema_valid": true,
+      "error_code": null
+    }
+  ]
+}

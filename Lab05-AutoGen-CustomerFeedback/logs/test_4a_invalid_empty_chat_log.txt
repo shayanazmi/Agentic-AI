@@ -1,0 +1,5 @@
+=== GroupChat Transcript: test_4a_invalid_empty (sess-70ea98b1) ===
+Mode: rejected | Termination: PREFLIGHT_REJECTED:ERR_EMPTY_INPUT | Turns: 0 | Refinements: 0 | Tokens: 0 | Latency: 0.04 ms
+
+Errors:
+  - ERR_EMPTY_INPUT

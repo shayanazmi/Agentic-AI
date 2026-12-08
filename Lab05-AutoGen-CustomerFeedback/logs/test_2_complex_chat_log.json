@@ -1,0 +1,59 @@
+{
+  "session_id": "sess-6fc2b9f0",
+  "scenario_name": "test_2_complex",
+  "execution_mode": "nim_round_robin",
+  "round_count": 4,
+  "refinement_count": 0,
+  "total_prompt_tokens": 1046,
+  "total_completion_tokens": 479,
+  "total_tokens": 1525,
+  "total_latency_ms": 5929.01,
+  "termination_reason": "Text 'FINAL_SYNTHESIS_COMPLETE' mentioned in TextMessage by Recommendation_Agent",
+  "errors": [],
+  "turns": [
+    {
+      "turn_index": 1,
+      "agent_name": "user",
+      "message_type": "TextMessage",
+      "content": "Analyze customer feedback ID=test_2_complex (validation_status=VALID).\nCustomer Feedback:\n\"\"\"I love the clean dashboard design and fast search, but my package arrived five days late and damaged, the checkout page overcharged my card twice, and the support agent was rude when I asked for a refund.\"\"\"\n\nCollaborate in sequence: Sentiment_Analyst -> Complaint_Analyst -> Recommendation_Agent.",
+      "duration_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 2,
+      "agent_name": "Sentiment_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"polarity\": \"mixed\", \"emotion\": \"frustration\", \"confidence\": 0.95, \"evidence_quote\": \"but my package arrived five days late and damaged\"}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 219,
+      "completion_tokens": 39,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 3,
+      "agent_name": "Complaint_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"complaints\": [{\"complaint_id\": \"C1\", \"category\": \"Delivery/Damage\", \"root_cause\": \"Late and damaged package delivery\", \"severity\": 4, \"evidence_quote\": \"my package arrived five days late and damaged\"}, {\"complaint_id\": \"C2\", \"category\": \"Billing\", \"root_cause\": \"Double charging during checkout\", \"severity\": 5, \"evidence_quote\": \"the checkout page overcharged my card twice\"}, {\"complaint_id\": \"C3\", \"category\": \"Support\", \"root_cause\": \"Rude customer support interaction\", \"severity\": 3, \"evidence_quote\": \"the support agent was rude when I asked for a refund\"}]}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 334,
+      "completion_tokens": 157,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 4,
+      "agent_name": "Recommendation_Agent",
+      "message_type": "TextMessage",
+      "content": "{\"actions\": [{\"action_id\": \"A1\", \"linked_complaint_id\": \"C2\", \"priority\": \"P1\", \"owner_team\": \"Billing\", \"action_text\": \"Immediately refund the duplicate charge and confirm correction to the customer.\", \"rationale\": \"Severity 5 complaint requires immediate P1 action to resolve financial error.\"}, {\"action_id\": \"A2\", \"linked_complaint_id\": \"C1\", \"priority\": \"P2\", \"owner_team\": \"Logistics\", \"action_text\": \"Initiate a claim for the damaged/late delivery and offer a shipping credit/replacement.\", \"rationale\": \"Severity 4 complaint requires P2 action to address fulfillment failure.\"}, {\"action_id\": \"A3\", \"linked_complaint_id\": \"C3\", \"priority\": \"P3\", \"owner_team\": \"Customer_Support\", \"action_text\": \"Review the support interaction recording and provide a sincere apology and service recovery gesture.\", \"rationale\": \"Severity 3 complaint requires follow-up to improve service quality.\"}], \"summary\": \"The customer experienced critical issues including double billing (P1), late/damaged delivery (P2), and poor support interaction (P3). Immediate financial and logistics remediation is required.\"}\nFINAL_SYNTHESIS_COMPLETE",
+      "duration_ms": 0.0,
+      "prompt_tokens": 493,
+      "completion_tokens": 283,
+      "schema_valid": true,
+      "error_code": null
+    }
+  ]
+}

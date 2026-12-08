@@ -1,0 +1,39 @@
+{
+  "scenarios": [
+    {
+      "id": "test_1_simple",
+      "name": "Test 1: Simple Task",
+      "text": "The mobile app crashed twice during checkout and failed to complete my order."
+    },
+    {
+      "id": "test_2_complex",
+      "name": "Test 2: Complex Multi-Issue Task",
+      "text": "I love the clean dashboard design and fast search, but my package arrived five days late and damaged, the checkout page overcharged my card twice, and the support agent was rude when I asked for a refund."
+    },
+    {
+      "id": "test_3_refinement",
+      "name": "Test 3: Feedback and Refinement",
+      "text": "Great product quality overall, however the mobile app crashes every time I open billing invoices and the delivery arrived damaged."
+    },
+    {
+      "id": "test_4a_invalid_empty",
+      "name": "Test 4a: Invalid Empty Input",
+      "text": "   "
+    },
+    {
+      "id": "test_4b_invalid_spam",
+      "name": "Test 4b: Invalid Spam Input",
+      "text": "buy cheap followers now!!! click here now https://spam.example/1 https://spam.example/2"
+    },
+    {
+      "id": "test_4c_incomplete",
+      "name": "Test 4c: Incomplete Fragment",
+      "text": "broken?"
+    },
+    {
+      "id": "test_5_termination",
+      "name": "Test 5: Termination and Final Synthesis",
+      "text": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+=== GroupChat Transcript: test_4b_invalid_spam (sess-29de6fd0) ===
+Mode: rejected | Termination: PREFLIGHT_REJECTED:ERR_SPAM_INPUT | Turns: 0 | Refinements: 0 | Tokens: 0 | Latency: 0.05 ms
+
+Errors:
+  - ERR_SPAM_INPUT

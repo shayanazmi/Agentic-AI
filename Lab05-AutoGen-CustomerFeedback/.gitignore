@@ -1,0 +1,18 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+OAI_CONFIG_LIST
+OAI_CONFIG_LIST.json
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "session_id": "sess-29de6fd0",
+  "scenario_name": "test_4b_invalid_spam",
+  "feedback": {
+    "feedback_id": "test_4b_invalid_spam",
+    "raw_text": "buy cheap followers now!!! click here now https://spam.example/1 https://spam.example/2",
+    "clean_text": "buy cheap followers now!!! click here now https://spam.example/1 https://spam.example/2",
+    "char_count": 87,
+    "ascii_ratio": 1.0,
+    "validation_status": "INVALID_INPUT",
+    "error_code": "ERR_SPAM_INPUT",
+    "warning": "Input flagged as repetitive or promotional spam."
+  },
+  "status": "REJECTED_INPUT",
+  "execution_mode": "rejected",
+  "termination_reason": "PREFLIGHT_REJECTED:ERR_SPAM_INPUT",
+  "sentiment": null,
+  "complaints": [],
+  "recommendations": null,
+  "refinement_notes": [
+    "Input flagged as repetitive or promotional spam."
+  ],
+  "saved_files": {
+    "report_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_4b_invalid_spam_report.json",
+    "report_md": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_4b_invalid_spam_report.md",
+    "log_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_4b_invalid_spam_chat_log.json",
+    "log_txt": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_4b_invalid_spam_chat_log.txt"
+  }
+}

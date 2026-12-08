@@ -1,0 +1,16 @@
+{
+  "session_id": "sess-70ea98b1",
+  "scenario_name": "test_4a_invalid_empty",
+  "execution_mode": "rejected",
+  "round_count": 0,
+  "refinement_count": 0,
+  "total_prompt_tokens": 0,
+  "total_completion_tokens": 0,
+  "total_tokens": 0,
+  "total_latency_ms": 0.04,
+  "termination_reason": "PREFLIGHT_REJECTED:ERR_EMPTY_INPUT",
+  "errors": [
+    "ERR_EMPTY_INPUT"
+  ],
+  "turns": []
+}

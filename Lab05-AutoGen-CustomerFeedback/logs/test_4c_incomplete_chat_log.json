@@ -1,0 +1,59 @@
+{
+  "session_id": "sess-b92b0d0f",
+  "scenario_name": "test_4c_incomplete",
+  "execution_mode": "nim_round_robin",
+  "round_count": 4,
+  "refinement_count": 0,
+  "total_prompt_tokens": 827,
+  "total_completion_tokens": 208,
+  "total_tokens": 1035,
+  "total_latency_ms": 3117.63,
+  "termination_reason": "Text 'FINAL_SYNTHESIS_COMPLETE' mentioned in TextMessage by Recommendation_Agent",
+  "errors": [],
+  "turns": [
+    {
+      "turn_index": 1,
+      "agent_name": "user",
+      "message_type": "TextMessage",
+      "content": "Analyze customer feedback ID=test_4c_incomplete (validation_status=INCOMPLETE_OR_NON_ENGLISH).\nCustomer Feedback:\n\"\"\"broken?\"\"\"\n\nCollaborate in sequence: Sentiment_Analyst -> Complaint_Analyst -> Recommendation_Agent.",
+      "duration_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 2,
+      "agent_name": "Sentiment_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"polarity\": \"negative\", \"emotion\": \"anger\", \"confidence\": 0.9, \"evidence_quote\": \"broken?\"}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 188,
+      "completion_tokens": 30,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 3,
+      "agent_name": "Complaint_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"complaints\": [{\"complaint_id\": \"C1\", \"category\": \"Product Quality\", \"root_cause\": \"Product arrived damaged or defective\", \"severity\": 4, \"evidence_quote\": \"broken?\"}]}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 294,
+      "completion_tokens": 49,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 4,
+      "agent_name": "Recommendation_Agent",
+      "message_type": "TextMessage",
+      "content": "{\"actions\": [{\"action_id\": \"A1\", \"linked_complaint_id\": \"C1\", \"priority\": \"P1\", \"owner_team\": \"Logistics/QA\", \"action_text\": \"Initiate immediate replacement shipment for the damaged product and provide a prepaid return label.\", \"rationale\": \"Severity 4 requires P1/P2 action; the customer reported a broken item, necessitating immediate resolution.\"}], \"summary\": \"The customer reported a broken product, which requires immediate replacement and return instructions to resolve the high-severity quality issue.\"}\nFINAL_SYNTHESIS_COMPLETE",
+      "duration_ms": 0.0,
+      "prompt_tokens": 345,
+      "completion_tokens": 129,
+      "schema_valid": true,
+      "error_code": null
+    }
+  ]
+}

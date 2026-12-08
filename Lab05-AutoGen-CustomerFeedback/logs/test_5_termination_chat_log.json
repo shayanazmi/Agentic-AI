@@ -1,0 +1,48 @@
+{
+  "session_id": "sess-10076f60",
+  "scenario_name": "test_5_termination",
+  "execution_mode": "nim_round_robin",
+  "round_count": 3,
+  "refinement_count": 0,
+  "total_prompt_tokens": 499,
+  "total_completion_tokens": 172,
+  "total_tokens": 671,
+  "total_latency_ms": 2354.92,
+  "termination_reason": "Maximum number of messages 3 reached, current message count: 3",
+  "errors": [],
+  "turns": [
+    {
+      "turn_index": 1,
+      "agent_name": "user",
+      "message_type": "TextMessage",
+      "content": "Analyze customer feedback ID=test_5_termination (validation_status=VALID).\nCustomer Feedback:\n\"\"\"Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket.\"\"\"\n\nCollaborate in sequence: Sentiment_Analyst -> Complaint_Analyst -> Recommendation_Agent.",
+      "duration_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 2,
+      "agent_name": "Sentiment_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"polarity\": \"negative\", \"emotion\": \"frustration\", \"confidence\": 0.95, \"evidence_quote\": \"Checkout froze repeatedly\"}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 195,
+      "completion_tokens": 33,
+      "schema_valid": true,
+      "error_code": null
+    },
+    {
+      "turn_index": 3,
+      "agent_name": "Complaint_Analyst",
+      "message_type": "TextMessage",
+      "content": "{\"complaints\": [{\"complaint_id\": \"C1\", \"category\": \"Technical Issue\", \"root_cause\": \"Checkout process failure\", \"severity\": 4, \"evidence_quote\": \"Checkout froze repeatedly\"}, {\"complaint_id\": \"C2\", \"category\": \"Logistics\", \"root_cause\": \"Shipping delay\", \"severity\": 4, \"evidence_quote\": \"delivery was delayed by a week\"}, {\"complaint_id\": \"C3\", \"category\": \"Customer Support\", \"root_cause\": \"Unresponsive support\", \"severity\": 3, \"evidence_quote\": \"customer support ignored my ticket\"}]}",
+      "duration_ms": 0.0,
+      "prompt_tokens": 304,
+      "completion_tokens": 139,
+      "schema_valid": true,
+      "error_code": null
+    }
+  ]
+}

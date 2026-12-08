@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "session_id": "sess-10076f60",
+  "scenario_name": "test_5_termination",
+  "feedback": {
+    "feedback_id": "test_5_termination",
+    "raw_text": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket.",
+    "clean_text": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket.",
+    "char_count": 98,
+    "ascii_ratio": 1.0,
+    "validation_status": "VALID",
+    "error_code": null,
+    "warning": null
+  },
+  "status": "PARTIAL_SYNTHESIS",
+  "execution_mode": "nim_round_robin",
+  "termination_reason": "Maximum number of messages 3 reached, current message count: 3",
+  "sentiment": {
+    "polarity": "negative",
+    "emotion": "frustration",
+    "confidence": 0.95,
+    "evidence_quote": "Checkout froze repeatedly"
+  },
+  "complaints": [
+    {
+      "complaint_id": "C1",
+      "category": "Technical Issue",
+      "root_cause": "Checkout process failure",
+      "severity": 4,
+      "evidence_quote": "Checkout froze repeatedly"
+    },
+    {
+      "complaint_id": "C2",
+      "category": "Logistics",
+      "root_cause": "Shipping delay",
+      "severity": 4,
+      "evidence_quote": "delivery was delayed by a week"
+    },
+    {
+      "complaint_id": "C3",
+      "category": "Customer Support",
+      "root_cause": "Unresponsive support",
+      "severity": 3,
+      "evidence_quote": "customer support ignored my ticket"
+    }
+  ],
+  "recommendations": {
+    "actions": [
+      {
+        "action_id": "A1",
+        "linked_complaint_id": "C1",
+        "priority": "P1",
+        "owner_team": "Product Operations",
+        "action_text": "Investigate and resolve technical issue.",
+        "rationale": "Mapped from C1 (severity 4/5): Technical Issue."
+      },
+      {
+        "action_id": "A2",
+        "linked_complaint_id": "C2",
+        "priority": "P1",
+        "owner_team": "Product Operations",
+        "action_text": "Investigate and resolve logistics issue.",
+        "rationale": "Mapped from C2 (severity 4/5): Logistics."
+      },
+      {
+        "action_id": "A3",
+        "linked_complaint_id": "C3",
+        "priority": "P2",
+        "owner_team": "Customer Support Operations",
+        "action_text": "Coach support staff on escalation etiquette and enforce SLA response checks.",
+        "rationale": "Mapped from C3 (severity 3/5): Customer Support."
+      }
+    ],
+    "summary": "Generated 3 prioritized action(s) across 3 extracted complaint(s) (2 P1 urgent)."
+  },
+  "refinement_notes": [
+    "Applied deterministic action alignment after max turns or refinements."
+  ],
+  "saved_files": {
+    "report_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_5_termination_report.json",
+    "report_md": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_5_termination_report.md",
+    "log_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_5_termination_chat_log.json",
+    "log_txt": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_5_termination_chat_log.txt"
+  }
+}

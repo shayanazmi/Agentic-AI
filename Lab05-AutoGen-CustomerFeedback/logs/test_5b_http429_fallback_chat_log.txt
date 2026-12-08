@@ -1,0 +1,17 @@
+=== GroupChat Transcript: test_5b_http429_fallback (sess-3398fbae) ===
+Mode: fallback | Termination: API_RETRIES_EXHAUSTED_FALLBACK | Turns: 3 | Refinements: 0 | Tokens: 0 | Latency: 108.08 ms
+
+[Turn 1] Sentiment_Analyst (Fallback) (FallbackTurn, schema_valid=True, tokens=0+0):
+{"polarity":"negative","emotion":"frustrated","confidence":0.77,"evidence_quote":"Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"}
+------------------------------------------------------------
+[Turn 2] Complaint_Analyst (Fallback) (FallbackTurn, schema_valid=True, tokens=0+0):
+{"complaints": [{"complaint_id": "C1", "category": "Billing / Payment", "root_cause": "Customer reported issue matching keywords: checkout.", "severity": 5, "evidence_quote": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"}, {"complaint_id": "C2", "category": "Delivery / Fulfillment", "root_cause": "Customer reported issue matching keywords: delayed, delivery.", "severity": 4, "evidence_quote": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"}, {"complaint_id": "C3", "category": "Customer Support", "root_cause": "Customer reported issue matching keywords: ignored, support, ticket.", "severity": 3, "evidence_quote": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"}]}
+------------------------------------------------------------
+[Turn 3] Recommendation_Agent (Fallback) (FallbackTurn, schema_valid=True, tokens=0+0):
+{"actions":[{"action_id":"A1","linked_complaint_id":"C1","priority":"P1","owner_team":"Payments & Billing","action_text":"Audit checkout payment state and issue automated duplicate-charge refunds.","rationale":"Mapped from C1 (severity 5/5): Billing / Payment."},{"action_id":"A2","linked_complaint_id":"C2","priority":"P1","owner_team":"Logistics & Fulfillment","action_text":"Review carrier packaging standards and add automated delay alerts.","rationale":"Mapped from C2 (severity 4/5): Delivery / Fulfillment."},{"action_id":"A3","linked_complaint_id":"C3","priority":"P2","owner_team":"Customer Support Operations","action_text":"Coach support staff on escalation etiquette and enforce SLA response checks.","rationale":"Mapped from C3 (severity 3/5): Customer Support."}],"summary":"Generated 3 prioritized action(s) across 3 extracted complaint(s) (2 P1 urgent)."}
+# reason=API_RETRIES_EXHAUSTED
+------------------------------------------------------------
+Errors:
+  - Attempt 1 failed: Simulated HTTP 429 Too Many Requests from NVIDIA NIM
+  - Attempt 2 failed: Simulated HTTP 429 Too Many Requests from NVIDIA NIM
+  - Attempt 3 failed: Simulated HTTP 429 Too Many Requests from NVIDIA NIM

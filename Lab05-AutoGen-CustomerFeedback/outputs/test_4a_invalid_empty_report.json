@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "session_id": "sess-70ea98b1",
+  "scenario_name": "test_4a_invalid_empty",
+  "feedback": {
+    "feedback_id": "test_4a_invalid_empty",
+    "raw_text": "   ",
+    "clean_text": "",
+    "char_count": 0,
+    "ascii_ratio": 0.0,
+    "validation_status": "INVALID_INPUT",
+    "error_code": "ERR_EMPTY_INPUT",
+    "warning": "Feedback text is empty or whitespace-only."
+  },
+  "status": "REJECTED_INPUT",
+  "execution_mode": "rejected",
+  "termination_reason": "PREFLIGHT_REJECTED:ERR_EMPTY_INPUT",
+  "sentiment": null,
+  "complaints": [],
+  "recommendations": null,
+  "refinement_notes": [
+    "Feedback text is empty or whitespace-only."
+  ],
+  "saved_files": {
+    "report_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_4a_invalid_empty_report.json",
+    "report_md": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_4a_invalid_empty_report.md",
+    "log_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_4a_invalid_empty_chat_log.json",
+    "log_txt": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_4a_invalid_empty_chat_log.txt"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "session_id": "sess-29de6fd0",
+  "scenario_name": "test_4b_invalid_spam",
+  "execution_mode": "rejected",
+  "round_count": 0,
+  "refinement_count": 0,
+  "total_prompt_tokens": 0,
+  "total_completion_tokens": 0,
+  "total_tokens": 0,
+  "total_latency_ms": 0.05,
+  "termination_reason": "PREFLIGHT_REJECTED:ERR_SPAM_INPUT",
+  "errors": [
+    "ERR_SPAM_INPUT"
+  ],
+  "turns": []
+}

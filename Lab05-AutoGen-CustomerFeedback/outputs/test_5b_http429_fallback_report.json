@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "session_id": "sess-3398fbae",
+  "scenario_name": "test_5b_http429_fallback",
+  "feedback": {
+    "feedback_id": "test-5b-429",
+    "raw_text": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket.",
+    "clean_text": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket.",
+    "char_count": 98,
+    "ascii_ratio": 1.0,
+    "validation_status": "VALID",
+    "error_code": null,
+    "warning": null
+  },
+  "status": "DEGRADED_FALLBACK",
+  "execution_mode": "fallback",
+  "termination_reason": "API_RETRIES_EXHAUSTED_FALLBACK",
+  "sentiment": {
+    "polarity": "negative",
+    "emotion": "frustrated",
+    "confidence": 0.77,
+    "evidence_quote": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"
+  },
+  "complaints": [
+    {
+      "complaint_id": "C1",
+      "category": "Billing / Payment",
+      "root_cause": "Customer reported issue matching keywords: checkout.",
+      "severity": 5,
+      "evidence_quote": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"
+    },
+    {
+      "complaint_id": "C2",
+      "category": "Delivery / Fulfillment",
+      "root_cause": "Customer reported issue matching keywords: delayed, delivery.",
+      "severity": 4,
+      "evidence_quote": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"
+    },
+    {
+      "complaint_id": "C3",
+      "category": "Customer Support",
+      "root_cause": "Customer reported issue matching keywords: ignored, support, ticket.",
+      "severity": 3,
+      "evidence_quote": "Checkout froze repeatedly, delivery was delayed by a week, and customer support ignored my ticket"
+    }
+  ],
+  "recommendations": {
+    "actions": [
+      {
+        "action_id": "A1",
+        "linked_complaint_id": "C1",
+        "priority": "P1",
+        "owner_team": "Payments & Billing",
+        "action_text": "Audit checkout payment state and issue automated duplicate-charge refunds.",
+        "rationale": "Mapped from C1 (severity 5/5): Billing / Payment."
+      },
+      {
+        "action_id": "A2",
+        "linked_complaint_id": "C2",
+        "priority": "P1",
+        "owner_team": "Logistics & Fulfillment",
+        "action_text": "Review carrier packaging standards and add automated delay alerts.",
+        "rationale": "Mapped from C2 (severity 4/5): Delivery / Fulfillment."
+      },
+      {
+        "action_id": "A3",
+        "linked_complaint_id": "C3",
+        "priority": "P2",
+        "owner_team": "Customer Support Operations",
+        "action_text": "Coach support staff on escalation etiquette and enforce SLA response checks.",
+        "rationale": "Mapped from C3 (severity 3/5): Customer Support."
+      }
+    ],
+    "summary": "Generated 3 prioritized action(s) across 3 extracted complaint(s) (2 P1 urgent)."
+  },
+  "refinement_notes": [
+    "Switched to LocalFallbackEngine after bounded API retries exhausted."
+  ],
+  "saved_files": {
+    "report_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_5b_http429_fallback_report.json",
+    "report_md": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/outputs/test_5b_http429_fallback_report.md",
+    "log_json": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_5b_http429_fallback_chat_log.json",
+    "log_txt": "/Users/shayanazmi/college/academics/sem6/agentic-ai/lab/Lab05-AutoGen-CustomerFeedback/logs/test_5b_http429_fallback_chat_log.txt"
+  }
+}
