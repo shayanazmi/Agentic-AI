@@ -24,6 +24,7 @@ The motivation behind this repository is to **experiment, build, and learn** by 
 | **Lab 03** | **FastAPI Service with Custom Actions & OpenAPI** — *Discount Bleed Profit Auditor* | FastAPI, Uvicorn, Pandas preprocessing & imputation, Pydantic validation, custom POST actions, OpenAPI & Swagger UI | [`main.py`](./Lab03-FastAPI-DataScience/main.py) | [README](./Lab03-FastAPI-DataScience/README.md) |
 | **Lab 04** | **Semantic Kernel Service Wrapper & Function Chains** — *Retail Discount Bleed Pipeline* | Microsoft Semantic Kernel (`@kernel_function`), sequential function chaining, JSON envelopes, NVIDIA NIM + fallback, `pytest` | [`main.py`](./Lab04-SemanticKernel-FunctionChains/main.py) | [README](./Lab04-SemanticKernel-FunctionChains/README.md) |
 | **Lab 05** | **AutoGen Multi-Agent System with Group Chat** — *Customer Feedback Analysis* | `autogen-agentchat` (`RoundRobinGroupChat`, `SelectorGroupChat`), 3 specialist agents, Pydantic & quote guards, termination, NVIDIA NIM + fallback, `pytest` | [`lab05_customer_feedback.ipynb`](./Lab05-AutoGen-CustomerFeedback/lab05_customer_feedback.ipynb) | [README](./Lab05-AutoGen-CustomerFeedback/README.md) |
+| **Lab 06** | **CrewAI Role-Based Agents & Task Coordination** — *Placement Preparation Crew* | CrewAI (`Agent`, `Task`, `Crew`), `Process.sequential` vs `Process.hierarchical`, `context` chaining, `Placement Officer` manager, observability (`output_log_file`, `task_callback`, `usage_metrics`), NVIDIA NIM | [`lab6_crew.ipynb`](./Lab6/lab6_crew.ipynb) | [README](./Lab6/README.md) |
 | **LCA 02** | **LCA Activity 2** — *Built on Lab 01 Agent* | Applied persona-based agent activity extending Lab 01 | [`lca_activity_2_shayanazmi (1).ipynb`](./lca_activity_2_shayanazmi%20(1).ipynb) | — |
 
 ---
@@ -98,6 +99,14 @@ Agentic-AI/
 │   │   ├── 01_tests_1_to_4a_live_execution.jpg
 │   │   └── 02_tests_4a_to_5_selector_and_fallback.jpg
 │   └── tests/
+├── Lab6/                                  # Lab 06: CrewAI Role-Based Agents & Coordination
+│   ├── README.md
+│   ├── lab6_crew.ipynb
+│   ├── outputs/
+│   │   ├── riya_plan.md
+│   │   ├── riya_plan_hierarchical.md
+│   │   └── crew_log.txt
+│   └── screenshots/
 └── lca_activity_2_shayanazmi (1).ipynb    # LCA Activity 2 (using Lab 01 agent)
 ```
 
