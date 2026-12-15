@@ -1,0 +1,15 @@
+[o] Robot_Root
+    [-] LowBattery_Recharge
+        -^- Invert_BatteryOK
+            --> BatteryOK
+        --> GoToDock
+    -^- Run_Delivery_Once
+        {-} Delivery_Mission
+            --> ParcelAvailable
+            --> PickParcel
+            -^- Retry_Route
+                [-] Navigate_To_Room
+                    --> PathClear
+                    --> MoveToDestination
+            --> DeliverParcel
+            --> ReturnToDock

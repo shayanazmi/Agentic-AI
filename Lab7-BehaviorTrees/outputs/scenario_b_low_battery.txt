@@ -1,0 +1,126 @@
+=== Case (b): Low Battery at Start (battery=12%, obstacle=False) ===
+
+[Tick 01] Root=RUNNING | battery=12% | parcel=available | obstacle=False | pos=Charging Dock
+[o] Robot_Root [*]
+    [-] LowBattery_Recharge [*]
+        -^- Invert_BatteryOK [✓] -- failure -> success
+            --> BatteryOK [✕] -- Battery LOW (12% < 20%)
+        --> GoToDock [*] -- Moving to Charging Dock...
+    -^- Run_Delivery_Once [-]
+        {-} Delivery_Mission [-]
+            --> ParcelAvailable [-]
+            --> PickParcel [-]
+            -^- Retry_Route [-]
+                [-] Navigate_To_Room [-]
+                    --> PathClear [-]
+                    --> MoveToDestination [-]
+            --> DeliverParcel [-]
+            --> ReturnToDock [-]
+
+
+[Tick 02] Root=SUCCESS | battery=100% | parcel=available | obstacle=False | pos=Charging Dock
+[o] Robot_Root [✓]
+    [-] LowBattery_Recharge [✓]
+        -^- Invert_BatteryOK [✓] -- failure -> success
+            --> BatteryOK [✕] -- Battery LOW (12% < 20%)
+        --> GoToDock [✓] -- Recharged to 100%
+    -^- Run_Delivery_Once [-]
+        {-} Delivery_Mission [-]
+            --> ParcelAvailable [-]
+            --> PickParcel [-]
+            -^- Retry_Route [-]
+                [-] Navigate_To_Room [-]
+                    --> PathClear [-]
+                    --> MoveToDestination [-]
+            --> DeliverParcel [-]
+            --> ReturnToDock [-]
+
+
+[Tick 03] Root=RUNNING | battery=90% | parcel=picked_up | obstacle=False | pos=Main Corridor
+[o] Robot_Root [*]
+    [-] LowBattery_Recharge [✕]
+        -^- Invert_BatteryOK [✕] -- success -> failure
+            --> BatteryOK [✓] -- Battery OK (100%)
+        --> GoToDock [-] -- Recharged to 100%
+    -^- Run_Delivery_Once [*]
+        {-} Delivery_Mission [*]
+            --> ParcelAvailable [✓] -- Parcel: available
+            --> PickParcel [✓] -- Picked up parcel (battery=98%)
+            -^- Retry_Route [*] -- running [status: 0 failure from 4]
+                [-] Navigate_To_Room [*]
+                    --> PathClear [✓] -- Path clear
+                    --> MoveToDestination [*] -- Moving -> Main Corridor (left=2, battery=90%)
+            --> DeliverParcel [-]
+            --> ReturnToDock [-]
+
+
+[Tick 04] Root=RUNNING | battery=82% | parcel=picked_up | obstacle=False | pos=Staff Wing
+[o] Robot_Root [*]
+    [-] LowBattery_Recharge [✕]
+        -^- Invert_BatteryOK [✕] -- success -> failure
+            --> BatteryOK [✓] -- Battery OK (90%)
+        --> GoToDock [-] -- Recharged to 100%
+    -^- Run_Delivery_Once [*]
+        {-} Delivery_Mission [*]
+            --> ParcelAvailable [✓] -- Parcel: available
+            --> PickParcel [✓] -- Picked up parcel (battery=98%)
+            -^- Retry_Route [*] -- running [status: 0 failure from 4]
+                [-] Navigate_To_Room [*]
+                    --> PathClear [✓] -- Path clear
+                    --> MoveToDestination [*] -- Moving -> Staff Wing (left=1, battery=82%)
+            --> DeliverParcel [-]
+            --> ReturnToDock [-]
+
+
+[Tick 05] Root=RUNNING | battery=68% | parcel=delivered | obstacle=False | pos=Main Corridor
+[o] Robot_Root [*]
+    [-] LowBattery_Recharge [✕]
+        -^- Invert_BatteryOK [✕] -- success -> failure
+            --> BatteryOK [✓] -- Battery OK (82%)
+        --> GoToDock [-] -- Recharged to 100%
+    -^- Run_Delivery_Once [*]
+        {-} Delivery_Mission [*]
+            --> ParcelAvailable [✓] -- Parcel: available
+            --> PickParcel [✓] -- Picked up parcel (battery=98%)
+            -^- Retry_Route [✓] -- succeeded [status: 0 failure from 4]
+                [-] Navigate_To_Room [✓]
+                    --> PathClear [✓] -- Path clear
+                    --> MoveToDestination [✓] -- Arrived at Staff Room 302 (battery=74%)
+            --> DeliverParcel [✓] -- Delivered parcel (battery=72%)
+            --> ReturnToDock [*] -- Returning via Main Corridor (battery=68%)
+
+
+[Tick 06] Root=SUCCESS | battery=64% | parcel=delivered | obstacle=False | pos=Charging Dock
+[o] Robot_Root [✓]
+    [-] LowBattery_Recharge [✕]
+        -^- Invert_BatteryOK [✕] -- success -> failure
+            --> BatteryOK [✓] -- Battery OK (68%)
+        --> GoToDock [-] -- Recharged to 100%
+    -^- Run_Delivery_Once [✓] -- oneshot completed
+        {-} Delivery_Mission [✓]
+            --> ParcelAvailable [✓] -- Parcel: available
+            --> PickParcel [✓] -- Picked up parcel (battery=98%)
+            -^- Retry_Route [✓] -- succeeded [status: 0 failure from 4]
+                [-] Navigate_To_Room [✓]
+                    --> PathClear [✓] -- Path clear
+                    --> MoveToDestination [✓] -- Arrived at Staff Room 302 (battery=74%)
+            --> DeliverParcel [✓] -- Delivered parcel (battery=72%)
+            --> ReturnToDock [✓] -- Docked (battery=64%)
+
+
+[Tick 07] Root=SUCCESS | battery=64% | parcel=delivered | obstacle=False | pos=Charging Dock
+[o] Robot_Root [✓]
+    [-] LowBattery_Recharge [✕]
+        -^- Invert_BatteryOK [✕] -- success -> failure
+            --> BatteryOK [✓] -- Battery OK (64%)
+        --> GoToDock [-] -- Recharged to 100%
+    -^- Run_Delivery_Once [✓] -- oneshot completed
+        {-} Delivery_Mission [✓]
+            --> ParcelAvailable [✓] -- Parcel: available
+            --> PickParcel [✓] -- Picked up parcel (battery=98%)
+            -^- Retry_Route [✓] -- succeeded [status: 0 failure from 4]
+                [-] Navigate_To_Room [✓]
+                    --> PathClear [✓] -- Path clear
+                    --> MoveToDestination [✓] -- Arrived at Staff Room 302 (battery=74%)
+            --> DeliverParcel [✓] -- Delivered parcel (battery=72%)
+            --> ReturnToDock [✓] -- Docked (battery=64%)

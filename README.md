@@ -25,6 +25,7 @@ The motivation behind this repository is to **experiment, build, and learn** by 
 | **Lab 04** | **Semantic Kernel Service Wrapper & Function Chains** — *Retail Discount Bleed Pipeline* | Microsoft Semantic Kernel (`@kernel_function`), sequential function chaining, JSON envelopes, NVIDIA NIM + fallback, `pytest` | [`main.py`](./Lab04-SemanticKernel-FunctionChains/main.py) | [README](./Lab04-SemanticKernel-FunctionChains/README.md) |
 | **Lab 05** | **AutoGen Multi-Agent System with Group Chat** — *Customer Feedback Analysis* | `autogen-agentchat` (`RoundRobinGroupChat`, `SelectorGroupChat`), 3 specialist agents, Pydantic & quote guards, termination, NVIDIA NIM + fallback, `pytest` | [`lab05_customer_feedback.ipynb`](./Lab05-AutoGen-CustomerFeedback/lab05_customer_feedback.ipynb) | [README](./Lab05-AutoGen-CustomerFeedback/README.md) |
 | **Lab 06** | **CrewAI Role-Based Agents & Task Coordination** — *Placement Preparation Crew* | CrewAI (`Agent`, `Task`, `Crew`), `Process.sequential` vs `Process.hierarchical`, `context` chaining, `Placement Officer` manager, observability (`output_log_file`, `task_callback`, `usage_metrics`), NVIDIA NIM | [`lab6_crew.ipynb`](./Lab6/lab6_crew.ipynb) | [README](./Lab6/README.md) |
+| **Lab 07** | **Behavior Trees for Autonomous Agents** — *Campus Delivery Robot* | `py_trees` (`Selector`, `Sequence`), custom Conditions & Actions, shared `Blackboard`, `Inverter`/`Retry`/`OneShot` decorators, Graphviz tree rendering, BT vs FSM | [`lab7_behavior_trees.ipynb`](./Lab7-BehaviorTrees/lab7_behavior_trees.ipynb) | [README](./Lab7-BehaviorTrees/README.md) |
 | **LCA 02** | **LCA Activity 2** — *Built on Lab 01 Agent* | Applied persona-based agent activity extending Lab 01 | [`lca_activity_2_shayanazmi (1).ipynb`](./lca_activity_2_shayanazmi%20(1).ipynb) | — |
 
 ---
@@ -107,6 +108,15 @@ Agentic-AI/
 │   │   ├── riya_plan_hierarchical.md
 │   │   └── crew_log.txt
 │   └── screenshots/
+├── Lab7-BehaviorTrees/                    # Lab 07: Behavior Trees (Campus Delivery Robot)
+│   ├── README.md
+│   ├── lab7_behavior_trees.ipynb
+│   └── outputs/
+│       ├── tree_diagram.png
+│       ├── tree_structure.txt
+│       ├── scenario_a_normal.txt
+│       ├── scenario_b_low_battery.txt
+│       └── scenario_c_obstacle.txt
 └── lca_activity_2_shayanazmi (1).ipynb    # LCA Activity 2 (using Lab 01 agent)
 ```
 
