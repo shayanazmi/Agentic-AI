@@ -15,6 +15,10 @@ __pycache__/
 venv/
 env/
 
+# Vector DBs
+chroma_db/
+**/chroma_db/
+
 # macOS / OS files
 .DS_Store
 Thumbs.db

@@ -27,6 +27,7 @@ The motivation behind this repository is to **experiment, build, and learn** by 
 | **Lab 06** | **CrewAI Role-Based Agents & Task Coordination** — *Placement Preparation Crew* | CrewAI (`Agent`, `Task`, `Crew`), `Process.sequential` vs `Process.hierarchical`, `context` chaining, `Placement Officer` manager, observability (`output_log_file`, `task_callback`, `usage_metrics`), NVIDIA NIM | [`lab6_crew.ipynb`](./Lab6/lab6_crew.ipynb) | [README](./Lab6/README.md) |
 | **Lab 07** | **Behavior Trees for Autonomous Agents** — *Campus Delivery Robot* | `py_trees` (`Selector`, `Sequence`), custom Conditions & Actions, shared `Blackboard`, `Inverter`/`Retry`/`OneShot` decorators, Graphviz tree rendering, BT vs FSM | [`lab7_behavior_trees.ipynb`](./Lab7-BehaviorTrees/lab7_behavior_trees.ipynb) | [README](./Lab7-BehaviorTrees/README.md) |
 | **Lab 08** | **GPT Assistant with Actions & Control Barriers** — *CampusBot* | OpenAI-compatible function calling, Control Barrier Functions (`h(x) >= 0`), human confirmation (`Confirm?`), `actions_log.csv`, prompt vs barrier comparison | [`lab8_assistant.py`](./Lab8/lab8_assistant.py) | [README](./Lab8/README.md) |
+| **Lab 09** | **RAG System with LangChain & Vector DBs** — *CampusBot Document Assistant* | `PyPDFLoader`, `RecursiveCharacterTextSplitter`, `all-MiniLM-L6-v2`, `ChromaDB` persistence, LCEL chain with citations, 10-Q eval + No-RAG, chunk/k/MMR experiments | [`lab9_rag.py`](./Lab9/lab9_rag.py) | [README](./Lab9/README.md) |
 | **Lab 10** | **Systematic Prompt Engineering with Evaluation Rubrics** — *CampusBot Quiz Generator* | 5 prompt versions (`v1`–`v5`), 75 runs (`5×5×3`), automated JSON checks, 5-criterion rubric (Human vs LLM-as-Judge), `scores_chart.png` | [`lab10_prompts.py`](./Lab10/lab10_prompts.py) | [README](./Lab10/README.md) |
 | **LCA 02** | **LCA Activity 2** — *Built on Lab 01 Agent* | Applied persona-based agent activity extending Lab 01 | [`lca_activity_2_shayanazmi (1).ipynb`](./lca_activity_2_shayanazmi%20(1).ipynb) | — |
 
@@ -123,6 +124,11 @@ Agentic-AI/
 │   ├── README.md
 │   ├── lab8_assistant.py
 │   ├── actions_log.csv
+│   └── screenshots/
+├── Lab9/                                  # Lab 09: RAG with LangChain & ChromaDB
+│   ├── README.md
+│   ├── lab9_rag.py
+│   ├── docs/
 │   └── screenshots/
 ├── Lab10/                                 # Lab 10: Systematic Prompt Engineering
 │   ├── README.md
