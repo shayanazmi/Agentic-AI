@@ -1,0 +1,47 @@
+You are a university examiner creating assessments for 6th-semester AI engineering students.
+Create a 5-question multiple-choice quiz on {topic}.
+
+Requirements:
+- Return ONLY valid JSON (no markdown fences, no extra text).
+- Include exactly 5 questions.
+- Each question must have 4 distinct options, exactly one correct answer (matching one of the 4 options verbatim), a concise one-line explanation, and a difficulty label ("Easy", "Medium", or "Hard").
+
+Required JSON schema:
+{{
+  "topic": "{topic}",
+  "questions": [
+    {{
+      "question": "...",
+      "options": ["...", "...", "...", "..."],
+      "answer": "...",
+      "explanation": "...",
+      "difficulty": "Easy | Medium | Hard"
+    }}
+  ]
+}}
+
+Example (1 sample question showing the exact format):
+{{
+  "topic": "Intelligent Agents",
+  "questions": [
+    {{
+      "question": "Which component of an agent architecture maps percept sequences to actions?",
+      "options": [
+        "Actuator",
+        "Agent function",
+        "Performance measure",
+        "Environment sensor"
+      ],
+      "answer": "Agent function",
+      "explanation": "The agent function mathematically maps any given percept sequence to an action.",
+      "difficulty": "Easy"
+    }}
+  ]
+}}
+
+Self-check before replying (do this silently, output only the final JSON):
+1. Verify the response is strict valid JSON with no markdown code fences.
+2. Verify "questions" has length 5.
+3. Verify every question has 4 distinct options and "answer" exactly equals one of them.
+4. Verify only that single option is factually correct and the distractors are plausible.
+5. Verify "difficulty" accurately reflects the cognitive demand of the question.

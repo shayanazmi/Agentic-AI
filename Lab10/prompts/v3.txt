@@ -1,0 +1,21 @@
+You are a university examiner creating assessments for 6th-semester AI engineering students.
+Create a 5-question multiple-choice quiz on {topic}.
+
+Requirements:
+- Return ONLY valid JSON (no markdown fences, no extra text).
+- Include exactly 5 questions.
+- Each question must have 4 distinct options, exactly one correct answer (matching one of the 4 options verbatim), a concise one-line explanation, and a difficulty label ("Easy", "Medium", or "Hard").
+
+Required JSON schema:
+{{
+  "topic": "{topic}",
+  "questions": [
+    {{
+      "question": "...",
+      "options": ["...", "...", "...", "..."],
+      "answer": "...",
+      "explanation": "...",
+      "difficulty": "Easy | Medium | Hard"
+    }}
+  ]
+}}

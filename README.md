@@ -27,6 +27,7 @@ The motivation behind this repository is to **experiment, build, and learn** by 
 | **Lab 06** | **CrewAI Role-Based Agents & Task Coordination** — *Placement Preparation Crew* | CrewAI (`Agent`, `Task`, `Crew`), `Process.sequential` vs `Process.hierarchical`, `context` chaining, `Placement Officer` manager, observability (`output_log_file`, `task_callback`, `usage_metrics`), NVIDIA NIM | [`lab6_crew.ipynb`](./Lab6/lab6_crew.ipynb) | [README](./Lab6/README.md) |
 | **Lab 07** | **Behavior Trees for Autonomous Agents** — *Campus Delivery Robot* | `py_trees` (`Selector`, `Sequence`), custom Conditions & Actions, shared `Blackboard`, `Inverter`/`Retry`/`OneShot` decorators, Graphviz tree rendering, BT vs FSM | [`lab7_behavior_trees.ipynb`](./Lab7-BehaviorTrees/lab7_behavior_trees.ipynb) | [README](./Lab7-BehaviorTrees/README.md) |
 | **Lab 08** | **GPT Assistant with Actions & Control Barriers** — *CampusBot* | OpenAI-compatible function calling, Control Barrier Functions (`h(x) >= 0`), human confirmation (`Confirm?`), `actions_log.csv`, prompt vs barrier comparison | [`lab8_assistant.py`](./Lab8/lab8_assistant.py) | [README](./Lab8/README.md) |
+| **Lab 10** | **Systematic Prompt Engineering with Evaluation Rubrics** — *CampusBot Quiz Generator* | 5 prompt versions (`v1`–`v5`), 75 runs (`5×5×3`), automated JSON checks, 5-criterion rubric (Human vs LLM-as-Judge), `scores_chart.png` | [`lab10_prompts.py`](./Lab10/lab10_prompts.py) | [README](./Lab10/README.md) |
 | **LCA 02** | **LCA Activity 2** — *Built on Lab 01 Agent* | Applied persona-based agent activity extending Lab 01 | [`lca_activity_2_shayanazmi (1).ipynb`](./lca_activity_2_shayanazmi%20(1).ipynb) | — |
 
 ---
@@ -123,6 +124,14 @@ Agentic-AI/
 │   ├── lab8_assistant.py
 │   ├── actions_log.csv
 │   └── screenshots/
+├── Lab10/                                 # Lab 10: Systematic Prompt Engineering
+│   ├── README.md
+│   ├── lab10_prompts.py
+│   ├── prompts/
+│   ├── results.csv
+│   ├── human_scores.csv
+│   ├── judge_scores.csv
+│   └── scores_chart.png
 └── lca_activity_2_shayanazmi (1).ipynb    # LCA Activity 2 (using Lab 01 agent)
 ```
 
